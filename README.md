@@ -62,7 +62,7 @@ The [IdP-Initiated FedCM](https://github.com/fedidcg/idp-initiated) explainer go
 
 We think this proposal can be useful for agentic browsing mode and non-agentic browsing mode.
 
-The second proposal, called the [potentially_approved_sites](https://github.com/samuelgoto?tab=repositories), complements the first one to give the agentic browser a signal from the identity provider whether the user has an account on a website or not. 
+The second proposal, called the [potentially_approved_sites]([https://github.com/samuelgoto?tab=repositories](https://github.com/samuelgoto/proposal-potentially-approved-sites)), complements the first one to give the agentic browser a signal from the identity provider whether the user has an account on a website or not. 
 
 Unfortunately, this is a weak signal with false positives and false negatives, so there is an alternative under consideration described below with a different set of trade-offs.
 
@@ -72,7 +72,7 @@ With these two proposals to extend FedCM, along with its existing deployment, we
 
 ## Increasing precision
 
-The [potentially_approved_sites](https://github.com/samuelgoto?tab=repositories) has the unfortunate property that it might contain false positives and false negatives, so we’ve been exploring introducing a [<login>](https://github.com/fedidcg/login-element) element ([I2P](https://groups.google.com/a/chromium.org/g/blink-dev/c/uXmdPPN2NUI/m/DpbG_eKBCQAJ)) to give the agentic browser a deterministic signal (rather than an approximate one). 
+The [potentially_approved_sites]([https://github.com/samuelgoto?tab=repositories](https://github.com/samuelgoto/proposal-potentially-approved-sites)) has the unfortunate property that it might contain false positives and false negatives, so we’ve been exploring introducing a [<login>](https://github.com/fedidcg/login-element) element ([I2P](https://groups.google.com/a/chromium.org/g/blink-dev/c/uXmdPPN2NUI/m/DpbG_eKBCQAJ)) to give the agentic browser a deterministic signal (rather than an approximate one). 
 
 We think this proposal can be useful for agentic browsing mode and non-agentic browsing mode. We are still investigating how to deploy.
 
